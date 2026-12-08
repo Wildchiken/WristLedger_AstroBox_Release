@@ -1,0 +1,143 @@
+{
+  "item": {
+    "id": "com.wristledger.band",
+    "restype": "quick_app",
+    "name": "腕账",
+    "description": "抬腕就知道，今天还能花多少。\n\n- 两步记一笔：点分类，输金额\n- 记之前先看到：存后还剩多少\n- 预算条一眼看清，超支变红\n- 不设预算：自动跟你平时的花销比\n- 明细、统计、24 个分类\n- 连上手机：免费插件「腕账同步」按月看每一笔、导出表格（也能导成钱迹、iCost 的导入格式）、备份和恢复\n\n离线使用，不联网，不收集数据。\n适配小米手环 9 / 10 / 11（含 NFC 版）、手环 9 Pro / 10 Pro、REDMI Watch 5 / 6。",
+    "preview": [
+      "media/preview1.png",
+      "media/preview2.png",
+      "media/preview3.png",
+      "media/preview4.png",
+      "media/preview5.png",
+      "media/preview6.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "Oi",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "反馈问题",
+      "url": "https://github.com/Wildchiken/WristLedger_AstroBox_Release/issues",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.wristledger.band.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架。"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.wristledger.band.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架。"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.wristledger.band.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.wristledger.band.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.wristledger.band.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.wristledger.band.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.wristledger.band.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.wristledger.band.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.wristledger.band.release.1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次上架。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "腕账同步"
+        }
+      ]
+    }
+  }
+}
